@@ -1,2 +1,2 @@
-1.0.8
-https://github.com/TDKkit/tdk/releases/download/v1.0.8/TDK_Kit_Share.exe
+1.0.9
+https://github.com/TDKkit/tdk/releases/download/v1.0.9/TDK_Kit_Share.exe
