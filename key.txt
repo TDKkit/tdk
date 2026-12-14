@@ -1,5 +1,5 @@
 chính
-cdde7b6245ffbfb0728c3e55da31a6ae5|extra=lhd
+cdde7b6245ffbfb0728c3e55da31a6ae5|deny=Kiểm tra kỹ năng,Theo dõi tổ đội|extra=lhd
 55ca3173025a35f3f53ec086e8ca1a6f5
 fae47a0c07b21d4c862228c9cb45b70e5
 d94266a761b3a55f1580575992f11f1d5
